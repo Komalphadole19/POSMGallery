@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results skipped="0" failed="0" total="2" passed="2">
+  <reporter-output>
+    <line>
+      <![CDATA[Home page open successfully]]>
+    </line>
+  </reporter-output>
+  <suite name="Default suite" duration-ms="42570" started-at="2025-10-06T10:09:33Z" finished-at="2025-10-06T10:10:15Z">
+    <groups>
+    </groups>
+    <test name="Default test" duration-ms="42570" started-at="2025-10-06T10:09:33Z" finished-at="2025-10-06T10:10:15Z">
+      <class name="New_Package.UploadContent">
+        <test-method status="PASS" signature="openURL()[pri:0, instance:New_Package.UploadContent@16c0663d]" name="openURL" is-config="true" duration-ms="21002" started-at="2025-10-06T15:39:33Z" finished-at="2025-10-06T15:39:54Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openURL -->
+        <test-method status="PASS" signature="VerifyHomeTitle()[pri:0, instance:New_Package.UploadContent@16c0663d]" name="VerifyHomeTitle" duration-ms="8916" started-at="2025-10-06T15:39:54Z" finished-at="2025-10-06T15:40:02Z">
+          <reporter-output>
+            <line>
+              <![CDATA[Home page open successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- VerifyHomeTitle -->
+        <test-method status="PASS" signature="ScreenshotBy(org.testng.ITestResult)[pri:0, instance:New_Package.UploadContent@16c0663d]" name="ScreenshotBy" is-config="true" duration-ms="296" started-at="2025-10-06T15:40:02Z" finished-at="2025-10-06T15:40:03Z">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=VerifyHomeTitle status=SUCCESS method=POSMSetup.VerifyHomeTitle()[pri:0, instance:New_Package.UploadContent@16c0663d] output=Home page open successfully]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ScreenshotBy -->
+        <test-method status="PASS" signature="PosmUploadContent()[pri:0, instance:New_Package.UploadContent@16c0663d]" name="PosmUploadContent" duration-ms="12022" started-at="2025-10-06T15:40:03Z" finished-at="2025-10-06T15:40:15Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- PosmUploadContent -->
+        <test-method status="PASS" signature="ScreenshotBy(org.testng.ITestResult)[pri:0, instance:New_Package.UploadContent@16c0663d]" name="ScreenshotBy" is-config="true" duration-ms="301" started-at="2025-10-06T15:40:15Z" finished-at="2025-10-06T15:40:15Z">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=PosmUploadContent status=SUCCESS method=UploadContent.PosmUploadContent()[pri:0, instance:New_Package.UploadContent@16c0663d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ScreenshotBy -->
+      </class> <!-- New_Package.UploadContent -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

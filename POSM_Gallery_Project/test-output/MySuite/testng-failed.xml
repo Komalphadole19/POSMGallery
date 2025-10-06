@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [MySuite]">
+  <test name="MyTest">
+    <classes>
+      <class name="New_Package.Appuser"/>
+    </classes>
+  </test> <!-- MyTest -->
+  <test name="MyTest(failed)">
+    <classes>
+      <class name="New_Package.Appuser">
+        <methods>
+          <include name="ClickCompare"/>
+          <include name="openURL"/>
+          <include name="ScreenshotBy"/>
+          <include name="LoginTest"/>
+          <include name="CreateBrand"/>
+          <include name="CompareElement"/>
+        </methods>
+      </class> <!-- New_Package.Appuser -->
+    </classes>
+  </test> <!-- MyTest(failed) -->
+</suite> <!-- Failed suite [MySuite] -->
