@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<suite name="MySuite" >
+
+<suite name="MySuite"  parallel="false">
   
   <test name="MyTest">
     <classes>
@@ -9,21 +10,20 @@
       <include name ="CreateBrand"/>
       <include name ="ScreenshotBy"/>
        <include name ="takeScreenshot"/>
-        <include name ="LoginTest"/>
-         <include name ="CheckProductTest"/>
+       <include name ="CheckProductTest"/>
           <include name ="ClickCompare"/>
           <include name ="CompareElement"/>
-    </classes>
-    
+            <include name ="LoginTest"/>
+     </classes>
      <classes>
       <class name="New_Package.UploadContent"/>
-      <include name ="PosmUploadContent"/>
-    </classes>
+        <include name ="PosmUploadContent"/>
+     </classes>
      <classes>
       <class name="New_Package.Appuser"/>
-      <include name ="PosmAppuser"/>
-    </classes>
-    
+        <include name ="PosmUploadContent"/>
+     </classes>
+     
    </test>
 
 </suite>
