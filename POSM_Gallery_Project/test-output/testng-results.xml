@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results skipped="4" failed="1" total="9" passed="4">
+<testng-results skipped="0" failed="1" total="8" passed="7">
   <reporter-output>
     <line>
       <![CDATA[Home page open successfully]]>
@@ -8,104 +8,95 @@
       <![CDATA[Brand data added successfully]]>
     </line>
   </reporter-output>
-  <suite name="MySuite" duration-ms="74920" started-at="2025-10-08T10:26:19Z" finished-at="2025-10-08T10:27:34Z">
+  <suite name="Default suite" duration-ms="74418" started-at="2025-10-10T05:03:57Z" finished-at="2025-10-10T05:05:11Z">
     <groups>
       <group name="login">
-        <method signature="POSMSetup.LoginTest()[pri:3, instance:New_Package.Appuser@5a01ccaa]" name="LoginTest" class="New_Package.POSMSetup"/>
+        <method signature="POSMSetup.LoginTest()[pri:3, instance:New_Package.Appuser@4ec6a292]" name="LoginTest" class="New_Package.POSMSetup"/>
       </group> <!-- login -->
     </groups>
-    <test name="MyTest" duration-ms="74920" started-at="2025-10-08T10:26:19Z" finished-at="2025-10-08T10:27:34Z">
+    <test name="Default test" duration-ms="74418" started-at="2025-10-10T05:03:57Z" finished-at="2025-10-10T05:05:11Z">
       <class name="New_Package.Appuser">
-        <test-method status="PASS" signature="openURL()[pri:0, instance:New_Package.Appuser@5a01ccaa]" name="openURL" is-config="true" duration-ms="8629" started-at="2025-10-08T15:56:20Z" finished-at="2025-10-08T15:56:28Z">
+        <test-method status="PASS" signature="openURL()[pri:0, instance:New_Package.Appuser@4ec6a292]" name="openURL" is-config="true" duration-ms="10354" started-at="2025-10-10T10:33:57Z" finished-at="2025-10-10T10:34:07Z">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- openURL -->
-        <test-method status="PASS" signature="PosmAppuser()[pri:0, instance:New_Package.Appuser@5a01ccaa]" name="PosmAppuser" duration-ms="3565" started-at="2025-10-08T15:56:28Z" finished-at="2025-10-08T15:56:32Z">
+        <test-method status="PASS" signature="PosmAppuser()[pri:0, instance:New_Package.Appuser@4ec6a292]" name="PosmAppuser" duration-ms="13268" started-at="2025-10-10T10:34:07Z" finished-at="2025-10-10T10:34:21Z">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- PosmAppuser -->
-        <test-method status="PASS" signature="ScreenshotBy(org.testng.ITestResult)[pri:0, instance:New_Package.Appuser@5a01ccaa]" name="ScreenshotBy" is-config="true" duration-ms="246" started-at="2025-10-08T15:56:32Z" finished-at="2025-10-08T15:56:32Z">
+        <test-method status="PASS" signature="ScreenshotBy(org.testng.ITestResult)[pri:0, instance:New_Package.Appuser@4ec6a292]" name="ScreenshotBy" is-config="true" duration-ms="450" started-at="2025-10-10T10:34:21Z" finished-at="2025-10-10T10:34:21Z">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=PosmAppuser status=SUCCESS method=Appuser.PosmAppuser()[pri:0, instance:New_Package.Appuser@5a01ccaa] output={null}]]]>
+                <![CDATA[[TestResult name=PosmAppuser status=SUCCESS method=Appuser.PosmAppuser()[pri:0, instance:New_Package.Appuser@4ec6a292] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- ScreenshotBy -->
-        <test-method status="PASS" signature="VerifyHomeTitle()[pri:0, instance:New_Package.Appuser@5a01ccaa]" name="VerifyHomeTitle" duration-ms="2056" started-at="2025-10-08T15:56:32Z" finished-at="2025-10-08T15:56:34Z">
+        <test-method status="PASS" signature="VerifyHomeTitle()[pri:0, instance:New_Package.Appuser@4ec6a292]" name="VerifyHomeTitle" duration-ms="2050" started-at="2025-10-10T10:34:21Z" finished-at="2025-10-10T10:34:23Z">
           <reporter-output>
             <line>
               <![CDATA[Home page open successfully]]>
             </line>
           </reporter-output>
         </test-method> <!-- VerifyHomeTitle -->
-        <test-method status="PASS" signature="ScreenshotBy(org.testng.ITestResult)[pri:0, instance:New_Package.Appuser@5a01ccaa]" name="ScreenshotBy" is-config="true" duration-ms="360" started-at="2025-10-08T15:56:34Z" finished-at="2025-10-08T15:56:34Z">
+        <test-method status="PASS" signature="ScreenshotBy(org.testng.ITestResult)[pri:0, instance:New_Package.Appuser@4ec6a292]" name="ScreenshotBy" is-config="true" duration-ms="249" started-at="2025-10-10T10:34:23Z" finished-at="2025-10-10T10:34:23Z">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=VerifyHomeTitle status=SUCCESS method=POSMSetup.VerifyHomeTitle()[pri:0, instance:New_Package.Appuser@5a01ccaa] output=Home page open successfully]]]>
+                <![CDATA[[TestResult name=VerifyHomeTitle status=SUCCESS method=POSMSetup.VerifyHomeTitle()[pri:0, instance:New_Package.Appuser@4ec6a292] output=Home page open successfully]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- ScreenshotBy -->
-        <test-method status="PASS" signature="PosmUploadContent()[pri:0, instance:New_Package.Appuser@5a01ccaa]" name="PosmUploadContent" duration-ms="12037" started-at="2025-10-08T15:56:34Z" finished-at="2025-10-08T15:56:46Z">
+        <test-method status="PASS" signature="PosmUploadContent()[pri:0, instance:New_Package.Appuser@4ec6a292]" name="PosmUploadContent" duration-ms="11358" started-at="2025-10-10T10:34:23Z" finished-at="2025-10-10T10:34:35Z">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- PosmUploadContent -->
-        <test-method status="PASS" signature="ScreenshotBy(org.testng.ITestResult)[pri:0, instance:New_Package.Appuser@5a01ccaa]" name="ScreenshotBy" is-config="true" duration-ms="250" started-at="2025-10-08T15:56:46Z" finished-at="2025-10-08T15:56:47Z">
+        <test-method status="PASS" signature="ScreenshotBy(org.testng.ITestResult)[pri:0, instance:New_Package.Appuser@4ec6a292]" name="ScreenshotBy" is-config="true" duration-ms="345" started-at="2025-10-10T10:34:35Z" finished-at="2025-10-10T10:34:35Z">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=PosmUploadContent status=SUCCESS method=UploadContent.PosmUploadContent()[pri:0, instance:New_Package.Appuser@5a01ccaa] output={null}]]]>
+                <![CDATA[[TestResult name=PosmUploadContent status=SUCCESS method=UploadContent.PosmUploadContent()[pri:0, instance:New_Package.Appuser@4ec6a292] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- ScreenshotBy -->
-        <test-method status="PASS" signature="CreateBrand()[pri:1, instance:New_Package.Appuser@5a01ccaa]" name="CreateBrand" duration-ms="9112" started-at="2025-10-08T15:56:47Z" finished-at="2025-10-08T15:56:56Z">
+        <test-method status="PASS" signature="CreateBrand()[pri:1, instance:New_Package.Appuser@4ec6a292]" name="CreateBrand" duration-ms="8464" started-at="2025-10-10T10:34:35Z" finished-at="2025-10-10T10:34:44Z">
           <reporter-output>
             <line>
               <![CDATA[Brand data added successfully]]>
             </line>
           </reporter-output>
         </test-method> <!-- CreateBrand -->
-        <test-method status="PASS" signature="ScreenshotBy(org.testng.ITestResult)[pri:0, instance:New_Package.Appuser@5a01ccaa]" name="ScreenshotBy" is-config="true" duration-ms="244" started-at="2025-10-08T15:56:56Z" finished-at="2025-10-08T15:56:56Z">
+        <test-method status="PASS" signature="ScreenshotBy(org.testng.ITestResult)[pri:0, instance:New_Package.Appuser@4ec6a292]" name="ScreenshotBy" is-config="true" duration-ms="220" started-at="2025-10-10T10:34:44Z" finished-at="2025-10-10T10:34:44Z">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=CreateBrand status=SUCCESS method=POSMSetup.CreateBrand()[pri:1, instance:New_Package.Appuser@5a01ccaa] output=Brand data added successfully]]]>
+                <![CDATA[[TestResult name=CreateBrand status=SUCCESS method=POSMSetup.CreateBrand()[pri:1, instance:New_Package.Appuser@4ec6a292] output=Brand data added successfully]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- ScreenshotBy -->
-        <test-method status="FAIL" signature="Edit()[pri:0, instance:New_Package.Appuser@5a01ccaa]" name="Edit" duration-ms="34262" started-at="2025-10-08T15:56:56Z" depends-on-methods="New_Package.POSMSetup.CreateBrand" finished-at="2025-10-08T15:57:30Z">
-          <exception class="org.openqa.selenium.WebDriverException">
+        <test-method status="FAIL" signature="ViewBrand()[pri:2, instance:New_Package.Appuser@4ec6a292]" name="ViewBrand" duration-ms="120" started-at="2025-10-10T10:34:44Z" depends-on-methods="New_Package.POSMSetup.CreateBrand" finished-at="2025-10-10T10:34:44Z">
+          <exception class="java.lang.AssertionError">
             <message>
-              <![CDATA[java.net.ConnectException: Failed to connect to localhost/0:0:0:0:0:0:0:1:15237
-Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:25:48'
-System info: host: 'DESKTOP-UJAHHIE', ip: '192.168.1.6', os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_202'
-Driver info: driver.version: RemoteWebDriver]]>
+              <![CDATA[ Duplicate entry found in admin panel expected [false] but found [true]]]>
             </message>
             <full-stacktrace>
-              <![CDATA[org.openqa.selenium.WebDriverException: java.net.ConnectException: Failed to connect to localhost/0:0:0:0:0:0:0:1:15237
-Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:25:48'
-System info: host: 'DESKTOP-UJAHHIE', ip: '192.168.1.6', os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_202'
-Driver info: driver.version: RemoteWebDriver
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:92)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:552)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:323)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElementByCssSelector(RemoteWebDriver.java:420)
-	at org.openqa.selenium.By$ByCssSelector.findElement(By.java:431)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:315)
-	at New_Package.POSMSetup.Edit(POSMSetup.java:153)
+              <![CDATA[java.lang.AssertionError:  Duplicate entry found in admin panel expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:94)
+	at org.testng.Assert.failNotEquals(Assert.java:513)
+	at org.testng.Assert.assertFalse(Assert.java:63)
+	at New_Package.POSMSetup.ViewBrand(POSMSetup.java:119)
 	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 	at sun.reflect.NativeMethodAccessorImpl.invoke(Unknown Source)
 	at sun.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source)
@@ -130,217 +121,69 @@ Driver info: driver.version: RemoteWebDriver
 	at org.testng.remote.RemoteTestNG.run(RemoteTestNG.java:113)
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:206)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:177)
-Caused by: java.net.ConnectException: Failed to connect to localhost/0:0:0:0:0:0:0:1:15237
-	at okhttp3.internal.connection.RealConnection.connectSocket(RealConnection.java:247)
-	at okhttp3.internal.connection.RealConnection.connect(RealConnection.java:165)
-	at okhttp3.internal.connection.StreamAllocation.findConnection(StreamAllocation.java:257)
-	at okhttp3.internal.connection.StreamAllocation.findHealthyConnection(StreamAllocation.java:135)
-	at okhttp3.internal.connection.StreamAllocation.newStream(StreamAllocation.java:114)
-	at okhttp3.internal.connection.ConnectInterceptor.intercept(ConnectInterceptor.java:42)
-	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.java:147)
-	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.java:121)
-	at okhttp3.internal.cache.CacheInterceptor.intercept(CacheInterceptor.java:93)
-	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.java:147)
-	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.java:121)
-	at okhttp3.internal.http.BridgeInterceptor.intercept(BridgeInterceptor.java:93)
-	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.java:147)
-	at okhttp3.internal.http.RetryAndFollowUpInterceptor.intercept(RetryAndFollowUpInterceptor.java:126)
-	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.java:147)
-	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.java:121)
-	at okhttp3.RealCall.getResponseWithInterceptorChain(RealCall.java:200)
-	at okhttp3.RealCall.execute(RealCall.java:77)
-	at org.openqa.selenium.remote.internal.OkHttpClient.execute(OkHttpClient.java:103)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:155)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:83)
-	... 30 more
-Caused by: java.net.ConnectException: Connection refused: connect
-	at java.net.DualStackPlainSocketImpl.waitForConnect(Native Method)
-	at java.net.DualStackPlainSocketImpl.socketConnect(Unknown Source)
-	at java.net.AbstractPlainSocketImpl.doConnect(Unknown Source)
-	at java.net.AbstractPlainSocketImpl.connectToAddress(Unknown Source)
-	at java.net.AbstractPlainSocketImpl.connect(Unknown Source)
-	at java.net.PlainSocketImpl.connect(Unknown Source)
-	at java.net.SocksSocketImpl.connect(Unknown Source)
-	at java.net.Socket.connect(Unknown Source)
-	at okhttp3.internal.platform.Platform.connectSocket(Platform.java:129)
-	at okhttp3.internal.connection.RealConnection.connectSocket(RealConnection.java:245)
-	... 50 more
 ]]>
             </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.WebDriverException -->
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- Edit -->
-        <test-method status="FAIL" signature="ScreenshotBy(org.testng.ITestResult)[pri:0, instance:New_Package.Appuser@5a01ccaa]" name="ScreenshotBy" is-config="true" duration-ms="0" started-at="2025-10-08T15:57:30Z" finished-at="2025-10-08T15:57:30Z">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[[TestResult name=Edit status=FAILURE method=POSMSetup.Edit()[pri:0, instance:New_Package.Appuser@5a01ccaa] output={null}]]]>
-              </value>
-            </param>
-          </params>
-          <exception class="org.openqa.selenium.WebDriverException">
-            <message>
-              <![CDATA[java.net.ConnectException: Failed to connect to localhost/0:0:0:0:0:0:0:1:15237
-Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:25:48'
-System info: host: 'DESKTOP-UJAHHIE', ip: '192.168.1.6', os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_202'
-Driver info: driver.version: RemoteWebDriver]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.openqa.selenium.WebDriverException: java.net.ConnectException: Failed to connect to localhost/0:0:0:0:0:0:0:1:15237
-Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:25:48'
-System info: host: 'DESKTOP-UJAHHIE', ip: '192.168.1.6', os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_202'
-Driver info: driver.version: RemoteWebDriver
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:92)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:552)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:609)
-	at org.openqa.selenium.remote.RemoteWebDriver.getScreenshotAs(RemoteWebDriver.java:295)
-	at New_Package.POSMSetup.takeScreenshot(POSMSetup.java:232)
-	at New_Package.POSMSetup.ScreenshotBy(POSMSetup.java:224)
-	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-	at sun.reflect.NativeMethodAccessorImpl.invoke(Unknown Source)
-	at sun.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source)
-	at java.lang.reflect.Method.invoke(Unknown Source)
-	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:86)
-	at org.testng.internal.Invoker.invokeConfigurationMethod(Invoker.java:514)
-	at org.testng.internal.Invoker.invokeConfigurations(Invoker.java:215)
-	at org.testng.internal.Invoker.invokeMethod(Invoker.java:709)
-	at org.testng.internal.Invoker.invokeTestMethod(Invoker.java:822)
-	at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:1130)
-	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:129)
-	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:112)
-	at org.testng.TestRunner.privateRun(TestRunner.java:782)
-	at org.testng.TestRunner.run(TestRunner.java:632)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:366)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:361)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:319)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:268)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:86)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1244)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1169)
-	at org.testng.TestNG.run(TestNG.java:1064)
-	at org.testng.remote.RemoteTestNG.run(RemoteTestNG.java:113)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:206)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:177)
-Caused by: java.net.ConnectException: Failed to connect to localhost/0:0:0:0:0:0:0:1:15237
-	at okhttp3.internal.connection.RealConnection.connectSocket(RealConnection.java:247)
-	at okhttp3.internal.connection.RealConnection.connect(RealConnection.java:165)
-	at okhttp3.internal.connection.StreamAllocation.findConnection(StreamAllocation.java:257)
-	at okhttp3.internal.connection.StreamAllocation.findHealthyConnection(StreamAllocation.java:135)
-	at okhttp3.internal.connection.StreamAllocation.newStream(StreamAllocation.java:114)
-	at okhttp3.internal.connection.ConnectInterceptor.intercept(ConnectInterceptor.java:42)
-	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.java:147)
-	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.java:121)
-	at okhttp3.internal.cache.CacheInterceptor.intercept(CacheInterceptor.java:93)
-	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.java:147)
-	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.java:121)
-	at okhttp3.internal.http.BridgeInterceptor.intercept(BridgeInterceptor.java:93)
-	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.java:147)
-	at okhttp3.internal.http.RetryAndFollowUpInterceptor.intercept(RetryAndFollowUpInterceptor.java:126)
-	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.java:147)
-	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.java:121)
-	at okhttp3.RealCall.getResponseWithInterceptorChain(RealCall.java:200)
-	at okhttp3.RealCall.execute(RealCall.java:77)
-	at org.openqa.selenium.remote.internal.OkHttpClient.execute(OkHttpClient.java:103)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:155)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:83)
-	... 31 more
-Caused by: java.net.ConnectException: Connection refused: connect
-	at java.net.DualStackPlainSocketImpl.waitForConnect(Native Method)
-	at java.net.DualStackPlainSocketImpl.socketConnect(Unknown Source)
-	at java.net.AbstractPlainSocketImpl.doConnect(Unknown Source)
-	at java.net.AbstractPlainSocketImpl.connectToAddress(Unknown Source)
-	at java.net.AbstractPlainSocketImpl.connect(Unknown Source)
-	at java.net.PlainSocketImpl.connect(Unknown Source)
-	at java.net.SocksSocketImpl.connect(Unknown Source)
-	at java.net.Socket.connect(Unknown Source)
-	at okhttp3.internal.platform.Platform.connectSocket(Platform.java:129)
-	at okhttp3.internal.connection.RealConnection.connectSocket(RealConnection.java:245)
-	... 51 more
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.WebDriverException -->
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- ScreenshotBy -->
-        <test-method status="SKIP" signature="ViewBrand()[pri:2, instance:New_Package.Appuser@5a01ccaa]" name="ViewBrand" duration-ms="16" started-at="2025-10-08T15:57:34Z" depends-on-methods="New_Package.POSMSetup.CreateBrand" finished-at="2025-10-08T15:57:34Z">
+          </exception> <!-- java.lang.AssertionError -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- ViewBrand -->
-        <test-method status="SKIP" signature="ScreenshotBy(org.testng.ITestResult)[pri:0, instance:New_Package.Appuser@5a01ccaa]" name="ScreenshotBy" is-config="true" duration-ms="0" started-at="2025-10-08T15:57:34Z" finished-at="2025-10-08T15:57:34Z">
+        <test-method status="PASS" signature="ScreenshotBy(org.testng.ITestResult)[pri:0, instance:New_Package.Appuser@4ec6a292]" name="ScreenshotBy" is-config="true" duration-ms="191" started-at="2025-10-10T10:34:44Z" finished-at="2025-10-10T10:34:44Z">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=ViewBrand status=FAILURE method=POSMSetup.ViewBrand()[pri:2, instance:New_Package.Appuser@4ec6a292] output={null}]]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- ScreenshotBy -->
-        <test-method status="SKIP" signature="LoginTest()[pri:3, instance:New_Package.Appuser@5a01ccaa]" name="LoginTest" duration-ms="0" started-at="2025-10-08T15:57:34Z" finished-at="2025-10-08T15:57:34Z">
+        <test-method status="PASS" signature="LoginTest()[pri:3, instance:New_Package.Appuser@4ec6a292]" name="LoginTest" duration-ms="21266" started-at="2025-10-10T10:34:44Z" finished-at="2025-10-10T10:35:05Z">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- LoginTest -->
-        <test-method status="SKIP" signature="ScreenshotBy(org.testng.ITestResult)[pri:0, instance:New_Package.Appuser@5a01ccaa]" name="ScreenshotBy" is-config="true" duration-ms="0" started-at="2025-10-08T15:57:34Z" finished-at="2025-10-08T15:57:34Z">
+        <test-method status="PASS" signature="ScreenshotBy(org.testng.ITestResult)[pri:0, instance:New_Package.Appuser@4ec6a292]" name="ScreenshotBy" is-config="true" duration-ms="1210" started-at="2025-10-10T10:35:05Z" finished-at="2025-10-10T10:35:07Z">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=LoginTest status=SUCCESS method=POSMSetup.LoginTest()[pri:3, instance:New_Package.Appuser@4ec6a292] output={null}]]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- ScreenshotBy -->
-        <test-method status="SKIP" signature="CheckProductTest()[pri:0, instance:New_Package.Appuser@5a01ccaa]" name="CheckProductTest" duration-ms="0" depends-on-groups="login" started-at="2025-10-08T15:57:34Z" finished-at="2025-10-08T15:57:34Z">
-          <exception class="java.lang.Throwable">
-            <message>
-              <![CDATA[Method POSMSetup.CheckProductTest()[pri:0, instance:New_Package.Appuser@5a01ccaa] depends on not successfully finished methods in group "login"]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.Throwable: Method POSMSetup.CheckProductTest()[pri:0, instance:New_Package.Appuser@5a01ccaa] depends on not successfully finished methods in group "login"
-	at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:1039)
-	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:129)
-	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:112)
-	at org.testng.TestRunner.privateRun(TestRunner.java:782)
-	at org.testng.TestRunner.run(TestRunner.java:632)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:366)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:361)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:319)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:268)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:86)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1244)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1169)
-	at org.testng.TestNG.run(TestNG.java:1064)
-	at org.testng.remote.RemoteTestNG.run(RemoteTestNG.java:113)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:206)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:177)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.Throwable -->
+        <test-method status="PASS" signature="CheckProductTest()[pri:0, instance:New_Package.Appuser@4ec6a292]" name="CheckProductTest" duration-ms="3651" depends-on-groups="login" started-at="2025-10-10T10:35:07Z" finished-at="2025-10-10T10:35:10Z">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- CheckProductTest -->
-        <test-method status="SKIP" signature="ClickCompare()[pri:0, instance:New_Package.Appuser@5a01ccaa]" name="ClickCompare" duration-ms="0" depends-on-groups="login" started-at="2025-10-08T15:57:34Z" finished-at="2025-10-08T15:57:34Z">
-          <exception class="java.lang.Throwable">
-            <message>
-              <![CDATA[Method POSMSetup.ClickCompare()[pri:0, instance:New_Package.Appuser@5a01ccaa] depends on not successfully finished methods in group "login"]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.Throwable: Method POSMSetup.ClickCompare()[pri:0, instance:New_Package.Appuser@5a01ccaa] depends on not successfully finished methods in group "login"
-	at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:1039)
-	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:129)
-	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:112)
-	at org.testng.TestRunner.privateRun(TestRunner.java:782)
-	at org.testng.TestRunner.run(TestRunner.java:632)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:366)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:361)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:319)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:268)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:86)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1244)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1169)
-	at org.testng.TestNG.run(TestNG.java:1064)
-	at org.testng.remote.RemoteTestNG.run(RemoteTestNG.java:113)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:206)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:177)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.Throwable -->
+        <test-method status="PASS" signature="ScreenshotBy(org.testng.ITestResult)[pri:0, instance:New_Package.Appuser@4ec6a292]" name="ScreenshotBy" is-config="true" duration-ms="489" started-at="2025-10-10T10:35:10Z" finished-at="2025-10-10T10:35:11Z">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=CheckProductTest status=SUCCESS method=POSMSetup.CheckProductTest()[pri:0, instance:New_Package.Appuser@4ec6a292] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ScreenshotBy -->
+        <test-method status="PASS" signature="ClickCompare()[pri:0, instance:New_Package.Appuser@4ec6a292]" name="ClickCompare" duration-ms="180" depends-on-groups="login" started-at="2025-10-10T10:35:11Z" finished-at="2025-10-10T10:35:11Z">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- ClickCompare -->
+        <test-method status="PASS" signature="ScreenshotBy(org.testng.ITestResult)[pri:0, instance:New_Package.Appuser@4ec6a292]" name="ScreenshotBy" is-config="true" duration-ms="470" started-at="2025-10-10T10:35:11Z" finished-at="2025-10-10T10:35:11Z">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=ClickCompare status=SUCCESS method=POSMSetup.ClickCompare()[pri:0, instance:New_Package.Appuser@4ec6a292] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ScreenshotBy -->
       </class> <!-- New_Package.Appuser -->
-    </test> <!-- MyTest -->
-  </suite> <!-- MySuite -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
 </testng-results>

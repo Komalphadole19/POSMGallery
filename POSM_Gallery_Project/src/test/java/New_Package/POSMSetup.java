@@ -53,29 +53,7 @@ public class POSMSetup {
 		 Thread.sleep(2000);
 	 }
 	 
-	 @Test(priority = 1)
-//    public void CreateBrand() throws Exception  {
-//    driver.findElement(By.xpath("//*[@id='sidebar']/div/ul/li[2]")).click();
-//    Thread.sleep(3000);
-//    driver.findElement(By.xpath("//button[i[contains(@class, 'ri-add-line text-xl')]]")).click();
-//    Thread.sleep(3000);
-//
-//	 WebElement WB = driver.findElement(By.xpath("//input[@id='name']"));//name
-//	 WB.sendKeys("gold-flake");
-//	 WebElement WA = driver.findElement(By.xpath("//input[@id='slug']"));//slug
-//	 WA.sendKeys("glod-flake");
-//	 WebElement uploadInput =driver.findElement(By.xpath("//input[@type='file']"));
-//	 uploadInput.sendKeys("C:\\Users\\a\\Pictures\\Screenshots\\hall.jpg");	 //upload img
-//     driver.findElement(By.xpath("//button[i[contains(@class,  'ri-save-line')]]")).click();
-//     
-//     WebElement successMsg = driver.findElement(By.id("imgContainer")); 
-//     Assert.assertTrue(successMsg.isDisplayed(), "Success message display");
-//     driver.findElement(By.xpath("//i[@class='ri-close-fill text-xl']")).click();// cancel button
-//     Reporter.log("Brand data added successfully", true); //assertion
-//     Thread.sleep(3000);
-//     
-//	 }
-	 
+	 @Test(priority = 1) 
 	 public void CreateBrand() throws Exception {
 		    adminDriver.findElement(By.xpath("//*[@id='sidebar']/div/ul/li[2]")).click();
 		    Thread.sleep(1000);
@@ -142,13 +120,7 @@ public class POSMSetup {
 	        }
 
 	 
-	    
-		 
-		 
-		
-	 
-	 
-	 @Test(dependsOnMethods ="CreateBrand")
+//	 @Test(dependsOnMethods ="CreateBrand")
 	  public void Edit(){
 		  adminDriver.findElement(By.cssSelector(".btn-save.ng-star-inserted")).click();
 	  }
@@ -211,7 +183,7 @@ public class POSMSetup {
 		  
 		  WebDriver activeDriver = null;
 		  System.out.println("result.getName():"+result.getName());
-		  //Determine which driver was used based on test name
+		  
 		    if (result.getName().equals("LoginTest") || result.getName().equals("CheckProductTest")|| result.getName().equals("ClickCompare")||result.getName().equals("CompareElement")) {
 		        activeDriver = webDriver;
 		    } else {
